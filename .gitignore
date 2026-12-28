@@ -1,0 +1,7 @@
+/data/
+/sample-data/
+__pycache__/
+*.pyc
+*.tmp
+*.log
+.env
